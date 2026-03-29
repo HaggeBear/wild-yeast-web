@@ -1,22 +1,58 @@
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-body {
-    font-family: 'Arial', sans-serif;
-    background-color: #FCF9F2; 
-    color: #2D2926;
-}
-
-h1, h2, h3 {
-    margin-bottom: 20px;
-    color: #A67B5B;
+:root{
+    /* Sätt variebler  baserat på dess funktion istället för färger */
+    --primary-color: #FCF9F2; /* Varmvid bas*/
+    --secondary-color: #b06023; /* Brödskorpebrun #A67B5B*/
+    --accent-color: #5E6738; /* Salviagrön*/
+    --text-color:  #2D2926; /* Mörk text*/
+    --text-font: font-family: 'Lato', sans-serif;
+    --header-font: font-family: "Playfair Disply";
 }
 
-p {
-    margin-bottom: 15px;
-    line-height: 1.6;
-    font: 'Lato', sans-serif;
+body{
+    background-color: var(--primary-color);
+    color:var(--text-color);
+    font-family: var(--text-font);
+    font-size: 1.25rem;
+    line-height: 1.5;
+}
+
+
+header {
+    background-color: var(--accent-color);
+    color: var(--primary-color)
+}
+
+
+h1 {
+    font-family: var(--header-font);
+    text-align: center;
+    color: var(--accent-color);
+    font-size: 4rem
+}
+
+h2 {
+    font-family: var(--header-font);
+    color: var(--secondary-color);
+    font-size: 2.0rem;
+}
+
+h3 {
+    font-family: var(--header-font);
+    color: var(--secondary-color);
+    font-size: 1.5rem;
+
+}
+
+section {
+    margin-block: 75px
+}
+
+.front-image {
+    width: 100%;
+}
+
+footer{
+    color: var(--primary-color);
+    background-color: var(--accent-color);
 }
